@@ -1,7 +1,7 @@
 <!-- swipterm-links -->
 # Link cài đặt
 
-## ParkSurf v1.0 cài youtube trên carplay ios 27.2.1
+## ParkSurf v1.0
 
 com.gappa.roadview
 
